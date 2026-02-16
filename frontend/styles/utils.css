@@ -1,0 +1,20 @@
+.custom-alert {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    background: #ff4d4d;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+
+    opacity: 0;
+    transition: 0.3s ease;
+    z-index: 999;
+}
+
+.custom-alert.show {
+    opacity: 1;
+}

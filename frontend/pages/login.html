@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles/login.css">
+    <link rel="stylesheet" href="../styles/utils.css">
+    <title>Login - G-S</title>
+</head>
+<body>
+    <main id="container">
+
+        <div class="form-container">
+            <div class="form register">
+                <h1>Cadastro</h1>
+                <input id="register-username" type="text" placeholder="Usuário" required>
+                <input id="register-email" type="email" placeholder="Email" required>
+                <input id="register-password" type="password" placeholder="Senha" required>
+                <button class="btn" onclick="register()">Cadastrar</button>
+                <p>Já tem conta? 
+                    <span onclick="toggle()">Login</span>
+                </p>
+            </div>
+
+            <div class="form login">
+                <h1>Login</h1>
+                <input id="login-username" type="text" placeholder="Usuário" required>
+                <input id="login-password" type="password" placeholder="Senha" required>
+                <button class="btn" onclick="login()">Entrar</button>
+                <p>Não tem conta? 
+                    <span onclick="toggle()">Cadastrar</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="overlay"></div>
+
+    </main>
+
+    <div id="custom-alert" class="custom-alert">
+        <p id="alert-message"></p>
+    </div>
+
+    <script src="../scripts/login.js"></script>
+    <script src="../scripts/utils.js"></script>
+</body>
+</html>
